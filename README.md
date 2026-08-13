@@ -1,6 +1,6 @@
 # 🎲 Jogo da Adivinhação em Python
 
-Este é o meu primeiro projeto em Python, desenvolvido durante o meu treinamento do zero ao dev!
+Este é o meu primeiro projeto em Python.
 
 ## 🚀 Sobre o Projeto
 O programa gera um número aleatório entre 1 e 10 e desafia o usuário a acertar o palpite, utilizando lógica condicional e entrada de dados interativa.
